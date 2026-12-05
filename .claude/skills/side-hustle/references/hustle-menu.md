@@ -24,6 +24,14 @@ Speed = typical days to a first paid invoice if the person already has the skill
 ## Tier 3: asset bets (do not count toward salary maths)
 Audience or newsletter in the niche, SaaS from a pattern repeated across clients, a brand with owned IP, a directory or data product. Pick the asset from what the cash engine teaches: the repeated pain, the repeated deliverable, the repeated question.
 
+## Search-led channels (for inbound mode)
+Where buyers already go looking, roughly fastest first:
+1. Freelance marketplaces with buyer search and fixed-price catalogs (Upwork Project Catalog, Fiverr Pro, Airtasker for local tasks). Days to weeks.
+2. Niche job boards and partner directories in the user's ecosystem. Weeks.
+3. Paid search on high-intent terms pointing at a sharp landing page. Days, but costs money per click; test small.
+4. App and template marketplaces (Shopify App Store, Microsoft AppSource, Etsy, Gumroad). Months to meaningful revenue, high ceiling for apps.
+5. SEO on owned sites, programmatic pages, lead-gen sites. 3 to 12 months, Google-dependent.
+
 ## Bias towards
 - Buyers who already pay for this (businesses, not consumers)
 - Problems tied to money saved, money made, or risk avoided, so the price is easy to justify

@@ -6,6 +6,7 @@ Source: stated preferences in conversation. Items marked (assumed) are guesses t
 - Background: ran own ecommerce business for nine years. Finance degree.
 - Systems: Microsoft Dynamics 365 Business Central power user. Strong on inventory concepts.
 - Builder: builds scripts, tools, spreadsheets and pages with Claude rather than hiring devs.
+- Acquisition mode: **inbound / search-led**. No cold calling or sales-heavy outbound. Strength is building listings, pages and products that beat competitors once a buyer is looking.
 - Style: direct, blunt, wants numbers, dislikes fluff. Likes ideas that end in something financial.
 
 ## To confirm (ask once, then record here)

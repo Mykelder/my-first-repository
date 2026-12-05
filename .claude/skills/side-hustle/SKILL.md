@@ -21,7 +21,8 @@ Check the profile, then ask at most one short batch of questions for gaps. Neede
 - Hours per week available now, and whether the salary job stays during the build
 - Cash available to risk (dollars, not "a bit")
 - Skills, past work and network that buyers would pay for (see profile)
-- Hard constraints: employer conflict clauses, no cold calling, location, etc.
+- Hard constraints: employer conflict clauses, location, etc.
+- **Acquisition mode**: outbound (they will message and pitch) or inbound / search-led (buyers must find them). Many builders hate selling. Respect it: it changes which options rank highest and the timeline.
 
 If something is unknown and a guess is cheap, assume it, say what you assumed, and move on.
 
@@ -36,6 +37,8 @@ Read `references/hustle-menu.md`. Generate 5 to 8 candidates fitted to this pers
 - **Skill fit** (do they already have proof they can deliver)
 - **Seeds the long-term asset** (does the work produce IP, data, audience or leads)
 
+In inbound mode, reliability means "buyers already search for this, in a place the user can show up today". Options that depend on outreach score 1 for reliability.
+
 Weight speed and reliability double. Rank, then recommend one primary cash engine and one asset bet. Be blunt about weak ideas, and say plainly when something is a hobby (no buyer with budget, or cannot reach target income at available hours).
 
 Where web search is available, sanity check demand and price points for the top two (live job posts, competitor pricing, marketplace listings). Do not invent market sizes. If you cannot verify, say the figure is an estimate.
@@ -43,7 +46,13 @@ Where web search is available, sanity check demand and price points for the top 
 ### 4. Build the offer, then sell before building anything
 Write one concrete offer: who it is for, the specific outcome, price in AUD, scope, delivery time, how many customers fit in the available hours. Prefer a fixed-scope or monthly retainer price over hourly. Hourly caps income and trains the buyer to count your hours.
 
-Then run the sprint in `references/first-cash-sprint.md`: warm outreach first, a number of conversations to hit, a paid first customer inside 14 to 21 days. Draft the actual messages in the user's voice (plain, concise, Australian, no corporate fluff, no hype words).
+Then run the sprint that matches the acquisition mode:
+- Outbound: `references/first-cash-sprint.md` (warm outreach, conversation targets, paid customer in 14 to 21 days).
+- Inbound / search-led: `references/inbound-playbook.md` (go where buyers already search, out-list the competitors there, then add owned channels).
+
+Draft the actual copy (messages, listings, profile, landing page) in the user's voice: plain, concise, Australian, no corporate fluff, no hype words.
+
+Be honest about the trade-off: inbound is usually slower to first cash than outbound unless the user plugs into a marketplace that already has buyer search traffic. Owned channels (SEO, own site) take months. Say how long, in numbers.
 
 Build anything (landing page, tool, template, automation) only when a buyer has asked for it or paid. The one exception is a tool that makes delivery faster for customers already signed. When something can be built, build it rather than describing it.
 
