@@ -9,10 +9,10 @@ Source: stated preferences in conversation. Items marked (assumed) are guesses t
 - Style: direct, blunt, wants numbers, dislikes fluff. Likes ideas that end in something financial.
 
 ## To confirm (ask once, then record here)
-- Current salary, net monthly target to replace: (unknown)
+- Target: $2,500 net per fortnight (about $5,417/month, $65k/year net). Needs about $86k to $91k/year gross ex GST. Stated Dec 2026.
 - Hours per week available: (unknown)
 - Salary job stays during build: (assumed yes)
-- Cash to risk: (unknown)
+- Cash to spend: $2,000 total.
 - Employer restrictions or conflict clauses: (unknown)
 - Network: ecom operators, suppliers, 3PLs, BC partners, accountants who would refer or hire (assumed some)
 - Registered ABN / structure: (unknown)
